@@ -2,7 +2,7 @@
 
 WordPress の SEO / LLMO 向けプラグイン・テーマを GitHub で公開しています。
 
-- 公開リポジトリ: `wp-` 付きプラグイン 45 個 ＋ テーマ 2 個
+- 公開リポジトリ: `wp-` 付きプラグイン ＋ テーマ
 - サイト: https://www.tsuyoshikashiwazaki.jp
 
 ## まず「Kashiwazaki SEO ControlPanel」を入れると楽です
